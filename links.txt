@@ -1,0 +1,19 @@
+# ============================================
+# XARR REPO — LINKS CONFIG
+# --------------------------------------------
+# Format:  key = url
+# Lines starting with # or // are ignored.
+# Leave a value empty (or delete the line) to
+# grey out that button automatically.
+# ============================================
+
+# ---- GTA V ----
+gta5_files   = https://example.com/your-gta5-files-link
+gta5_golder  = https://example.com/your-gta5-golder-link
+
+# ---- GTA IV ----
+gta4_files       = https://example.com/your-gta4-files-link
+gta4_necessities = https://example.com/your-gta4-necessities-link
+
+# ---- CONTACT ----
+telegram = https://t.me/Xarrkz
